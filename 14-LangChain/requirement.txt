@@ -2,3 +2,4 @@ langchain
 ipykernel
 isort
 black
+python-dotenv
