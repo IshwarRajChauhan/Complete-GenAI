@@ -3,3 +3,4 @@ ipykernel
 isort
 black
 python-dotenv
+langchain_core

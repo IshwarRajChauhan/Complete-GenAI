@@ -9,5 +9,7 @@ dependencies = [
     "ipykernel>=7.4.0",
     "isort>=9.0.2",
     "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.2",
     "python-dotenv>=1.2.4",
 ]
