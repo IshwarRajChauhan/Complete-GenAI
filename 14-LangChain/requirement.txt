@@ -4,3 +4,5 @@ isort
 black
 python-dotenv
 langchain_core
+requests
+beautifulsoup4
