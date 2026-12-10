@@ -6,3 +6,5 @@ python-dotenv
 langchain_core
 requests
 beautifulsoup4
+pypdf
+arxiv
