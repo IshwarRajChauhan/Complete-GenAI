@@ -10,3 +10,5 @@ pypdf
 arxiv
 langchain-text-splitters
 langchain-groq
+langchain-huggingface
+sentence-transformers
