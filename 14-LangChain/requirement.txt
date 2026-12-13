@@ -9,3 +9,4 @@ beautifulsoup4
 pypdf
 arxiv
 langchain-text-splitters
+langchain-groq
