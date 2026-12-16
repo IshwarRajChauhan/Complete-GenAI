@@ -17,3 +17,4 @@ langchain-community
 langchain-chroma
 faiss-cpu
 numpy
+chromadb
