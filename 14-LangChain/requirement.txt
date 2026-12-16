@@ -13,4 +13,7 @@ langchain-groq
 langchain-huggingface
 sentence-transformers
 langchain-ollama
+langchain-community
 langchain-chroma
+faiss-cpu
+numpy
