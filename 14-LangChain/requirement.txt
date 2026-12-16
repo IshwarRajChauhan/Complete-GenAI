@@ -12,3 +12,5 @@ langchain-text-splitters
 langchain-groq
 langchain-huggingface
 sentence-transformers
+langchain-ollama
+langchain-chroma
