@@ -33,21 +33,7 @@ Notes, notebooks and projects from NLP basics to LangChain, following Krish Naik
 
 Python, TensorFlow/Keras, scikit-learn, NLTK, Streamlit, LangChain, uv
 
-## Getting Started
 
-Requires Python 3.13+ and [uv](https://docs.astral.sh/uv/).
-
-```bash
-git clone https://github.com/IshwarRajChauhan/Complete-GenAI.git
-cd "Complete-GenAI/4-ANN Project Implementation"
-uv sync
-uv run streamlit run app.py
-```
-
-## Roadmap
-
-- [x] NLP fundamentals
-- [x] Deep learning and sequence model material
 - [ ] LangChain (in progress)
 - [ ] RAG
 - [ ] Hugging Face integration
