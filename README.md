@@ -29,12 +29,3 @@ Notes, notebooks and projects from NLP basics to LangChain, following Krish Naik
 - **IMDB Sentiment Analysis:** Simple RNN with a Streamlit app.
 - **Next Word Prediction:** LSTM/GRU experiments on *Hamlet*.
 
-## Tech Stack
-
-Python, TensorFlow/Keras, scikit-learn, NLTK, Streamlit, LangChain, uv
-
-
-- [ ] LangChain (in progress)
-- [ ] RAG
-- [ ] Hugging Face integration
-- [ ] End-to-end GenAI projects
