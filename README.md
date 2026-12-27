@@ -2,7 +2,6 @@
 
 Notes, notebooks and projects from NLP basics to LangChain, following Krish Naik's *Complete Generative AI Course with LangChain and Hugging Face*.
 
-> 🚧 **Work in progress.** New modules and code are added as I learn.
 
 ## Contents
 
